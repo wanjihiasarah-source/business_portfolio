@@ -1,0 +1,456 @@
+/* --- CSS VARIABLES FOR BLOOMPOINT BRANDING --- */
+:root {
+    --color_primary: #1a535c; /* Deep Teal/Forest Green (Trust, Strategy) */
+    --color_secondary: #f7b731; /* Muted Gold/Amber (Growth, Energy) */
+    --color_whatsapp: #25D366; /* Standard WhatsApp Green */
+    --color_background_light: #f8f8f8; /* Light Off-White */
+    --color_text: #333;
+    --font_heading: 'Montserrat', sans-serif;
+    --font_body: 'Open Sans', sans-serif;
+}
+
+/* --- BASIC RESETS AND TYPOGRAPHY --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font_body);
+    line-height: 1.6;
+    color: var(--color_text);
+    background-color: white;
+}
+
+h1, h2, h3 {
+    font-family: var(--font_heading);
+    color: var(--color_primary);
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color_primary);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--color_secondary);
+}
+
+/* --- GENERAL LAYOUT AND CTAS --- */
+section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section_subtitle {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.cta_button {
+    display: inline-block;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.primary_cta {
+    background-color: var(--color_primary);
+}
+
+.primary_cta:hover {
+    background-color: #0d383f;
+    transform: translateY(-2px);
+}
+
+/* 1. NAVIGATION */
+.main_header {
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.main_nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color_primary);
+}
+
+.nav_links {
+    list-style: none;
+    display: flex;
+}
+
+.nav_links li {
+    margin-left: 1.5rem;
+}
+
+.nav_links a {
+    font-weight: 500;
+    padding: 0.5rem 0;
+    color: var(--color_text);
+}
+
+.cta_button_nav {
+    background-color: var(--color_secondary);
+    color: white !important;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.burger_menu {
+    display: none; /* Hidden on desktop */
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* 2. HERO SECTION */
+.hero_section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 20px;
+    background-color: var(--color_background_light);
+}
+
+.hero_content {
+    flex: 2;
+    padding-right: 40px;
+}
+
+.hero_content h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-size: 1.25rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.hero_ctas {
+    display: flex;
+    gap: 15px;
+    margin-top: 1.5rem;
+    flex-wrap: wrap; 
+}
+
+.hero_image {
+    flex: 1;
+    text-align: right;
+}
+
+.hero_image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--color_secondary);
+}
+
+/* WhatsApp Specific Button Styling */
+.whatsapp_button {
+    background-color: var(--color_whatsapp); 
+    color: white !important;
+}
+
+.whatsapp_button:hover {
+    background-color: #1FAF54;
+    transform: translateY(-2px);
+}
+
+.whatsapp_button i {
+    margin-right: 8px;
+}
+
+
+/* 3. SERVICES SECTION */
+.services_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service_card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.service_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.service_card i {
+    font-size: 3rem;
+    color: var(--color_secondary);
+    margin-bottom: 0.5rem;
+}
+
+/* 4. EXPERTISE SECTION */
+.expertise_section {
+    background-color: var(--color_background_light);
+}
+
+.expertise_content {
+    display: flex;
+    gap: 30px;
+}
+
+.skills_box {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.background_box {
+    background-color: var(--color_primary);
+    color: white;
+}
+
+.background_box h3 {
+    color: var(--color_secondary);
+}
+
+.skill_tags span {
+    display: inline-block;
+    background: var(--color_secondary);
+    color: var(--color_primary);
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+
+/* 5. PROJECTS SECTION */
+.project_card {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    margin-bottom: 30px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.reverse_card {
+    flex-direction: row-reverse;
+    background: var(--color_background_light);
+}
+
+.project_details {
+    flex: 1;
+}
+
+.project_details h3 {
+    font-size: 1.8rem;
+}
+
+.project_tag {
+    display: inline-block;
+    background: var(--color_primary);
+    color: white;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    margin: 5px 5px 15px 0;
+}
+
+.project_details button {
+    background: var(--color_secondary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s;
+}
+
+.project_details button:hover {
+    background-color: #e09900;
+}
+
+/* 6. CONTACT SECTION */
+.contact_section {
+    background-color: var(--color_primary);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact_section h2, .contact_section p {
+    color: white;
+}
+
+.contact_form {
+    max-width: 600px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact_form input[type="text"],
+.contact_form input[type="email"],
+.contact_form textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact_form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.contact_form .cta_button {
+    background-color: var(--color_secondary);
+    color: var(--color_primary);
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.contact_form .cta_button:hover {
+    background-color: white;
+}
+
+/* 7. FOOTER */
+.main_footer {
+    background-color: #222;
+    color: #ccc;
+    padding: 40px 20px;
+}
+
+.footer_grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footer_grid h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer_grid a {
+    display: block;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.footer_grid a:hover {
+    color: var(--color_secondary);
+}
+
+.whatsapp_footer_link {
+    color: var(--color_whatsapp) !important;
+}
+
+/* --- RESPONSIVENESS (Mobile First) --- */
+@media (max-width: 900px) {
+    .hero_section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero_image {
+        margin-top: 30px;
+    }
+    .hero_content {
+        padding-right: 0;
+    }
+    .expertise_content {
+        flex-direction: column;
+    }
+    .project_card, .reverse_card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .nav_links {
+        display: none; /* Hide navigation links */
+    }
+    /* Mobile Menu Overlay Toggle handled by JS */
+    .nav_links.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 60px; /* Below header */
+        left: 0;
+        width: 100%;
+        background: white;
+        box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+        padding: 10px 0;
+    }
+    .nav_links li {
+        margin: 0;
+        text-align: center;
+    }
+    .nav_links li a {
+        display: block;
+        padding: 10px 0;
+    }
+
+    .burger_menu {
+        display: block; /* Show hamburger menu */
+    }
+    .hero_content h1 {
+        font-size: 2.5rem;
+    }
+    .hero_ctas {
+        flex-direction: column;
+    }
+    .cta_button {
+        width: 100%;
+        text-align: center;
+    }
+    .footer_grid {
+        grid-template-columns: 1fr;
+    }
+}

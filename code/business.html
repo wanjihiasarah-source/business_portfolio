@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomPoint - Growth-Focused Digital Solutions</title>
+    <!-- Link to the custom snake_case CSS file -->
+    <link rel="stylesheet" href="business.css"> 
+    <!-- Font Awesome for icons (essential for services and social media) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. NAVIGATION / HEADER SECTION -->
+    <header class="main_header" id="home_section">
+        <nav class="main_nav">
+            <!-- Logo area -->
+            <div class="logo">BloomPoint</div> 
+            
+            <!-- Navigation links -->
+            <ul class="nav_links">
+                <li><a href="#services_section">Services</a></li>
+                <li><a href="#expertise_section">My Expertise</a></li>
+                <li><a href="#projects_section">Projects</a></li>
+                <li><a href="#contact_section" class="cta_button_nav">Start Growing</a></li>
+            </ul>
+            
+            <!-- Hamburger menu for mobile -->
+            <div class="burger_menu">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- 2. HERO SECTION (The main selling point) -->
+    <section class="hero_section">
+        <div class="hero_content">
+            <h1>Strategic Automation for Business Growth.</h1>
+            <p class="tagline">BloomPoint combines financial insight and technical precision to deliver custom digital solutions that streamline operations and accelerate your brand's growth.</p>
+            
+            <!-- Dual CTA Buttons: Explore and Direct Chat -->
+            <div class="hero_ctas">
+                <a href="#services_section" class="cta_button primary_cta">Explore Solutions</a>
+                
+                <!-- NEW WHATSAPP BUTTON with personalized message -->
+                <a href="https://wa.me/254112064573?text=Hi%20Sarah,%20I%20saw%20your%20profile%20on%20BloomPoint%20and%20am%20interested%20in%20disussing%20a%20project.%20My%20main%20focus%20is%20[Efficiency/Automation/Website/Data%20Integrity].%20I%27d%20appreciate%20your%20strategic%20insight!" 
+                   class="cta_button whatsapp_button" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Chat Directly
+                </a>
+            </div>
+        </div>
+        <div class="hero_image">
+            <img src="me.jpeg" alt="Sarah Wanjihia, Founder of BloomPoint">
+        </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION (The 4 core offerings) -->
+    <section id="services_section" class="services_section">
+        <h2>Our Core Services</h2>
+        <p class="section_subtitle">Precision technology and strategic focus to reach your BloomPoint.</p>
+        <div class="services_grid">
+            
+            <!-- Service 1: Website Creation -->
+            <div class="service_card">
+                <i class="fas fa-desktop"></i>
+                <h3>Website Creation</h3>
+                <p>Custom, responsive websites built with modern HTML, CSS, and JavaScript, designed for speed and user experience.</p>
+            </div>
+
+            <!-- Service 2: Business Process Automation (Leveraging AI/Node.js skills) -->
+            <div class="service_card">
+                <i class="fas fa-robot"></i>
+                <h3>AI & Process Automation</h3>
+                <p>Develop bespoke systems (like contract or billing extraction) using technologies like Node.js and Gemini AI to eliminate manual data entry and errors.</p>
+            </div>
+            
+            <!-- Service 3: Database & Data Integrity (Leveraging Accounting/MySQL/POS skills) -->
+            <div class="service_card">
+                <i class="fas fa-database"></i>
+                <h3>Data Integrity & POS Systems</h3>
+                <p>Secure MySQL database design, inventory management, and integration with Point of Sale (POS) systems for accurate financial tracking and reporting.</p>
+            </div>
+
+            <!-- Service 4: Brand & Content Design -->
+            <div class="service_card">
+                <i class="fas fa-palette"></i>
+                <h3>Digital Branding & Content</h3>
+                <p>Creation of cohesive digital brand identities, including logo design and engaging online content for effective social presence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. EXPERTISE SECTION (Integrates CV/Skills to establish authority) -->
+    <section id="expertise_section" class="expertise_section">
+        <h2>The BloomPoint Advantage</h2>
+        <div class="expertise_content">
+            <div class="skills_box">
+                <h3>Technical Proficiencies</h3>
+                <div class="skill_tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>MySQL</span>
+                    <span>Node.js</span>
+                    <span>Google Gemini AI</span>
+                    <span>POS Systems</span>
+                    <span>Data Analysis</span>
+                </div>
+            </div>
+            <div class="skills_box background_box">
+                <h3>Financial & Strategic Core</h3>
+                <p>Founded by Sarah Wanjihia, combining a solid **Diploma in Accounting** with intensive study in **Business Information Technology**. This ensures all technical solutions are built with financial integrity and operational efficiency at the core, leading directly to growth.</p>
+                <p class="small_text">Areas of study include Financial Accounting, Business Systems Analysis, and Transaction Processing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PROJECTS SHOWCASE -->
+    <section id="projects_section" class="projects_section">
+        <h2>Featured Projects & Case Studies</h2>
+        <p class="section_subtitle">Real-world applications demonstrating efficiency and technical mastery.</p>
+        
+        <!-- Project 1: Automation -->
+        <div class="project_card">
+            <div class="project_details">
+                <h3>Rental Agreement Automation (AI-Powered)</h3>
+                <p>Refactored complex contract processing using a centralized TypeScript/Node.js architecture. Integrated **Google Gemini AI** to automatically convert raw documents (PDF/DOCX) into interactive, database-mapped HTML templates, significantly reducing document management time.</p>
+                <span class="project_tag">AI Integration</span>
+                <span class="project_tag">Backend Development</span>
+                <button onclick="view_automation_project()">View Case Study</button>
+            </div>
+        </div>
+
+        <!-- Project 2: Data Extraction -->
+        <div class="project_card reverse_card">
+            <div class="project_details">
+                <h3>KPLC Billing Data Extraction System</h3>
+                <p>Developed an AI-powered web tool that uses Google Gemini to instantly parse and structure messy billing text copied from KPLC accounts into clean, exportable JSON data, drastically improving data entry accuracy for financial reconciliation.</p>
+                <span class="project_tag">Financial Data</span>
+                <span class="project_tag">Text Parsing</span>
+                <button onclick="view_kplc_project()">View Live Demo</button>
+            </div>
+        </div>
+
+        <!-- Project 3: Database -->
+        <div class="project_card">
+            <div class="project_details">
+                <h3>Academic Database Management System</h3>
+                <p>Designed and implemented a robust relational MySQL database for managing business data, demonstrating proficiency in schema design, normalization, and efficient query writing for data retrieval and reporting.</p>
+                <span class="project_tag">Database Design</span>
+                <span class="project_tag">MySQL</span>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact_section" class="contact_section">
+        <h2>Ready to Find Your BloomPoint?</h2>
+        <p>Let's discuss how our technical and business expertise can drive operational growth for you.</p>
+        <form class="contact_form" id="contact_form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Tell us about your project or inquiry..." required></textarea>
+            <button type="submit" class="cta_button">Engage BloomPoint</button>
+        </form>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="main_footer">
+        <div class="footer_grid">
+            <div>
+                <h4>BloomPoint</h4> 
+                <p>&copy; 2024. All Rights Reserved.</p>
+            </div>
+            <div>
+                <h4>Contact Details</h4>
+                <p>Email: wanjihiasarah@gmail.com</p>
+                <p>Phone: +254 112 064 573</p>
+                <!-- Footer WhatsApp link -->
+                <a href="https://wa.me/254112064573?text=Hi%20Sarah,%20I%20saw%20your%20profile%20on%20BloomPoint%20and%20am%20interested%20in%20disussing%20a%20project.%20My%20main%20focus%20is%20[Efficiency/Automation/Website/Data%20Integrity].%20I%27d%20appreciate%20your%20strategic%20insight!" 
+                   target="_blank" class="whatsapp_footer_link">
+                   <i class="fab fa-whatsapp"></i> Message on WhatsApp
+                </a>
+            </div>
+            <div class="social_links">
+                <h4>Connect with Sarah Wanjihia</h4>
+                <a href="https://www.linkedin.com/in/sarah-wanjihia-77959b32a/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://www.instagram.com/_wan_jihia" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to the custom snake_case JavaScript file -->
+    <script src="bloompoint_script.js"></script>
+    <script>
+        // Project redirect functions based on your local environment setup
+        function view_kplc_project() {
+            window.open('http://localhost/kplc/v/code/kplc.html', '_blank');
+        }
+        function view_automation_project() {
+            window.open('http://localhost/agreements/v/code/pact.html', '_blank');
+        }
+    </script>
+</body>
+</html>
